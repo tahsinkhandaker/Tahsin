@@ -1,0 +1,20 @@
+Package: Tahsin
+Title: Tools for Analyzing the Friedman Dataset
+Version: 0.0.0.9000
+Authors@R: 
+    person("Tahsin", "Khandaker", email = "tahsinkhandaker@usf.edu", role = c("aut", "cre"))
+Description: 
+    Provides simple functions to load, summarize, and visualize the Friedman dataset,
+    including comparisons across gender, grades, and time spent on assignments.
+Depends: R (>= 3.1.2)
+Imports:
+    ggplot2,
+    dplyr
+License: CC0
+LazyData: true
+URL: https://github.com/tahsinkhandaker/Tahsin
+BugReports: https://github.com/tahsinkhandaker/Tahsin/issues
+Suggests: 
+    testthat,
+    knitr
+
